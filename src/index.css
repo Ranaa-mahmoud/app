@@ -1,0 +1,31 @@
+h1 {
+  max-width: 378px;
+  font-size: 48px;
+  font-weight: 700;
+  padding: 20px;
+}
+.pop_btn {
+  background-color: #edf1fa;
+  color: #4a70f8;
+  padding: 0.5rem 1.2rem;
+  font-size: 1.2rem;
+  font-weight: 400;
+  border: 1px solid rgba(21, 114, 211, 0.1);
+  border-radius: 8px;
+
+  display: inline-block;   /* مهم */
+  width: fit-content;      /* يخلي العرض على قد الكلمة */
+}
+.pop_title {
+    font-size: 2.9rem ;
+    font-weight: 600 ;
+    line-height: 1.2;
+    margin: 1.8rem 0;
+}
+.Testimonials{
+  background-image: url('/src/assets/imges/landing-page/sec-6/bg-sec6.png'),url('/src/assets/imges/landing-page/sec-6/bg-sec6.png');
+  background-repeat: no-repeat,no-repeat;
+  background-position: 90% top,10% 20%;
+  background-color:#f7fbff;
+  padding: 100px 0;
+}

@@ -1,0 +1,61 @@
+.text {
+  max-width: 400px;
+  transform: translate(30%, 60%);
+}
+.image {
+  background-image: url(/src/assets/imges/HeroSection/Frame.png);
+  background-size: 50% 90%;
+  background-repeat: no-repeat;
+  background-position: right;
+  background-origin: border-box;
+  width: 100%;
+  height: 100vh;
+  position: relative;
+}
+.car {
+  position: absolute;
+  top: 60%;
+  right: 0;
+  transform: translateY(-50%);
+  max-width: 70%;
+  z-index: 0;
+  animation-name: change;
+  animation-duration: 2s;
+  animation-timing-function: ease;
+  animation-delay: 0s;
+  animation-iteration-count: 1;
+  animation-direction: normal;
+  animation-fill-mode: forwards;
+  animation-play-state: running;
+}
+
+@keyframes change {
+  0% {
+    width: 10%;
+  }
+  100% {
+    width: 70%;
+  }
+}
+@media screen and (max-width: 768px) {
+  .image {
+    background-size: 100% 90%;
+    height: 700px;
+  }
+
+  .car {
+    max-width: 90%;
+    top: 70%;
+    transform: translateY(-50%);
+  }
+
+  .text {
+    position: absolute;
+    z-index: 2;
+    max-width: 90%;
+    top: 20%;
+    left: 10%;
+    transform: translate(0, 0);
+    text-align: left;
+  }
+}
